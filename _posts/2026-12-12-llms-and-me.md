@@ -5,7 +5,7 @@ excerpt:
 tags: []
 ---
 
-I was recently asked about my thoughts on using LLMs (or "AI" in the wider sense, but I'll stick with the term LLM). In my naïveté I have decided to put those thoughts on my blog. This is my reflection of where I am at, and not an attempt to convince anyone of anything. Hopefully it is useful to someone, somewhere.
+I was recently asked about my thoughts on using LLMs (or "AI" in the wider sense, but I'll stick with the term LLM). In my naïveté I have decided to put those thoughts on my blog. This is my reflection of where I am at. Hopefully it is useful to someone, somewhere.
 
 I have found the pace of AI over the last year challenging. My life certainly would have been calmer without AI. The irony that as tools programmer I now get to taste my own medicine of having my work automated is not lost on me. I'd like to think it at least made me more humble and empathetic as I now understand what it is like to have your identity crushed by a machine, as maybe coal workers had theirs crushed. If this wasn't your experience in the last year, good for you. It certainly was mine at times.
 
