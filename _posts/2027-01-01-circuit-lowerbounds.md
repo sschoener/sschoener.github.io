@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Some new circuit lower bounds for non-uniform depth-2 CC0[6]
+title: Lower bounds for circuits, upper bounds on my contributions
 excerpt: This is not a post about circuit complexity.
 tags: []
 mathjax: true
