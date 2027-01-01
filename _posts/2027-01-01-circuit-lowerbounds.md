@@ -8,7 +8,7 @@ mathjax: true
 
 I want to share my experience of using LLMs for math. Maybe there is something to learn here. There are also some new circuit lower bounds and results formalized in Lean [here](https://github.com/sschoener/mod6-and-bounds/). This post is not about the results themselves but about what I felt and experienced while working through this with LLMs.
 
-TL;DR, the work-in-progress not-yet-peer-reviewed results: For non-uniform depth-2 circuits of mod 6 gates: computing AND requires at least \\(n^{\log_2(3) - o(1)}\\) gates. Majority requires at least \\(n^2/\log(n)^2\\) gates. This comes along with a new non-symmetric (yet still block-symmetric) circuit for AND of size \\(2^{O(\sqrt{n \log(n)})}\\), below the existing lower bound of \\(2^{O(\sqrt{n}\log n)}\\) for symmetric circuits. The lower-bounds are probably close to what you can realistically get out of the method they use. In my opinion, the best way to interact with the results in the repository is to have an agent explain them to you. I have simpler versions of these lower bounds and I hope to write up some human readable versions if there is any need for that.
+TL;DR, the work-in-progress not-yet-peer-reviewed results: For non-uniform depth-2 circuits of mod 6 gates: computing AND requires at least \\(n^{\log_2(3) - o(1)}\\) gates. Majority requires at least \\(\Omega(n^2/\log(n)^2)\\) gates. This comes along with a new non-symmetric (yet still block-symmetric) circuit for AND of size \\(2^{O(\sqrt{n \log(n)})}\\), below the existing lower bound of \\(2^{\Omega(\sqrt{n}\log n)}\\) for symmetric circuits. The lower-bounds are probably close to what you can realistically get out of the method they use; it is mostly combinatorial. In my opinion, the best way to interact with the results in the repository is to have an agent explain them to you. I have simpler versions of these lower bounds and I hope to write up some human readable versions if there is any need for that.
 
 Now on to the post.
 
@@ -49,9 +49,9 @@ Naturally, I then asked about a bunch of related issues (different moduli, diffe
 I'm still digesting what I am learning from this. Some preliminary observations:
  * I have enjoyed this entire process, and it felt meaningful to me, even though there would have been a shorter way. I did more circuit complexity than at any other time in the last ten years and I understand more than before! A clear win.
  * I have tried to extend the AND-proof into any direction I could imagine and failed. More than anything else, I am curious whether someone else finds a better way to build on this.
- * I am conflicted and confused about what my contribution here is. On the one hand, even Astra 6.2 one-shots this. On the other hand, Astra 6.2 has been out since early November and I have not seen any results on new lower bounds. So clearly it did require a human to sit down and flail their meat-appendices for a while.
+ * I am conflicted and confused about what my contribution here is. On the one hand, even Astra 6.2 one-shots this. On the other hand, Astra 6.2 has been out since early November and I have not seen any results on new lower bounds for AND. So clearly it did require a human to sit down and flail their meat-appendices for a while.
  * I don't feel bad about releasing these proofs, because they are very much what I was looking for and they *did* come out of my research methodology. It's just that there would have been a much shorter way to get there.
- * While I have not really found a good use for using tens of agents at once for programming, I have totally found a use for them here. The limiting factor here is tokens, and unfortunately this work is not sponsored by OpenAI.
+ * While I have not really found a good use for using tens of agents at once for programming, I have totally found a use for them here. The limiting factor here is tokens, and unfortunately this work is not sponsored by OpenAI (or anyone else).
  * Astra 6.3 absolutely smoked everything else I tried. Especially compared to Claude, I've found that Astra 6.3 is quicker, more efficient, more direct and just generally a more pleasant model to work with.
 
 ---
@@ -67,4 +67,4 @@ Budget up to 2 hours wall time from your start. Record start UTC and check time 
 
 ---
 
-[^irony]: What an absurd state of the universe where it is appropriate to say "it doesn't just spit out a circuit lower bound immediately; it actually takes like 10 minutes to resolve this question that was open for 20 years."
+[^irony]: What an absurd state of the universe where it is appropriate to say "it doesn't just spit out a circuit lower bound immediately; it actually takes like 10 minutes to resolve this question that was open for 30 years."
