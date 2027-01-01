@@ -18,18 +18,18 @@ I have set out to revisit some math problems that have been at the back of my mi
 
 I was looking at one of the "simplest" questions in computational complexity: can very restricted models of computation compute AND efficiently? There are some details to this but essentially the model of computation is something like a depth 2 neural network with mod 6 as the non-linearity called a "mod 6 circuit" and we want to know how big it needs to be relative to the number of bits we want to compute AND for.
 
-If you are not familiar with complexity theory, you might ask: what kind of a time-waster question is that? We know very well how to compute AND over some bits! Well, one of the reasons to study these restricted models of computation is that for the actual models of computations you care about everything is so devlishly difficult that we struggle to prove almost anything.
+If you are not familiar with complexity theory, you might ask: what kind of a time-waster question is that? We know very well how to compute AND over some bits! Well, one of the reasons to study these restricted models of computation is that for the actual models of computations you care about everything is so devilishly difficult that we struggle to prove almost anything.
 
 You would hope that this gets much easier when you focus on simpler models of computation, and to some degree this is true, but it turns out to still be very difficult. While what you usually want to prove are results of the form "computation model X can't compute function Y efficiently" (a "lower bound" on the complexity of the problem), you are often more likely to find "for computation model X, you can't prove anything useful about function Y using methodology M because of some obstruction."
 
-Against this background, I came up with methodologies, hypotheses, approaches etc. until after a week or so (on Dec 27th) suddenly an unexpected result popped out: a super-linear size lower bound for circuits. This kind of result by itself doesn't settle any big questions but it is a surprising improvement on bounds that have been essentially unchanged for many years, for all I know. This felt like strong support that my methodology was working. I kept pushing, explored all directions, and soon realized that it is unlikey that I will make any kind of further progress in that direction - which is not an unusual state of affairs in complexity theory.
+Against this background, I came up with methodologies, hypotheses, approaches etc. until after a week or so (on Dec 27th) suddenly an unexpected result popped out: a super-linear size lower bound for circuits. This kind of result by itself doesn't settle any big questions but it is a surprising improvement on bounds that have been essentially unchanged for many years, for all I know. This felt like strong support that my methodology was working. I kept pushing, explored all directions, and soon realized that it is unlikely that I will make any kind of further progress in that direction - which is not an unusual state of affairs in complexity theory.
 
 At that point I wondered: was my methodology truly what helped here? Or am I just full of myself? This calls for an ablation study! In an ablation study, you gauge the impact of a part of your process by eliminating it and seeing how big of an impact on the overall performance this has. The part of the process to eliminate here is me, and this was very sobering.
 
 Here is my setup for this ablation study:
  * I start a new agent in isolation and just state the problem to it along with a request to prove a lower-bound. I give it some words of encouragement and vary how strong of a lower-bound I ask for ("the best you can do", super-linear, quadratic, polynomial, exponential),
  * I try this across different models (GPT Astra 6.3, Astra 6.2, Sol 6.1, the original GPT 6 Astra, Claude Opus 5.5, Fable 5.2 - newer Claude models refuse to do complexity theory research because of the cryptoanalysis restrictions on them),
- * I also let some friends run my prompts on their accounts, to control that my history with any of the models might pollute the results.
+ * I also let some friends run my prompts on their accounts, to ensure that my history with any of the models does not pollute the results.
 
 The precise (LLM-written) prompt I've used is at the bottom of the page.
 
