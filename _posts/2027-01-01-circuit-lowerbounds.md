@@ -49,10 +49,10 @@ Naturally, I then asked about a bunch of related issues (different moduli, diffe
 I'm still digesting what I am learning from this. Some preliminary observations:
  * I have enjoyed this entire process, and it felt meaningful to me, even though there would have been a shorter way. I did more circuit complexity than at any other time in the last ten years and I understand more than before! A clear win.
  * I have tried to extend the AND-proof into any direction I could imagine and failed. More than anything else, I am curious whether someone else finds a better way to build on this.
- * I am conflicted and confused about what my contribution here is. On the one hand, even Astra 6.2 one-shots this. On the other hand, Astra 6.2 has been out since early November and I have not seen any results on new lower bounds for AND. So clearly it did require a human to sit down and flail their meat-appendices for a while.
- * I don't feel bad about releasing these proofs, because they are very much what I was looking for and they *did* come out of my research methodology. It's just that there would have been a much shorter way to get there.
- * While I have not really found a good use for using tens of agents at once for programming, I have totally found a use for them here. The limiting factor here is tokens, and unfortunately this work is not sponsored by OpenAI (or anyone else).
- * Astra 6.3 absolutely smoked everything else I tried. Especially compared to Claude, I've found that Astra 6.3 is quicker, more efficient, more direct and just generally a more pleasant model to work with.
+ * I am conflicted and confused about what my contribution here is. On the one hand, even Astra 6.2 one-shots this some of the time. On the other hand, Astra 6.2 has been out since early November and I have not seen any results on new lower bounds for AND. So clearly it did require a human to sit down and flail their meat-appendices for a while.
+ * I don't feel bad about releasing these proofs, because they are very much what I was looking for and they *did* come out of my research methodology. It's just that there would have been a much shorter way to get there. Once you break them down, you also realize that combinatorics like that is likely where LLMs are exceptionally strong - yet I don't expect any "real" progress or understanding to come from more intricate combinatorics.
+ * While I have not really found a good use for using tens of agents at once for programming, I have totally found a use for them when doing math. The limiting factor here is tokens, and unfortunately this work is not sponsored by OpenAI (or anyone else).
+ * Astra 6.3 absolutely smoked everything else I tried. Especially compared to Claude Opus 5.5/Fable 5.2, I've found that Astra 6.3 is quicker, more efficient, more direct and just generally a more pleasant model to work with.
 
 ---
 
